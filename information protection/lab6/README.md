@@ -1,4 +1,3 @@
-```text
 # Лабораторная работа № 6
 ## Подбор паролей в операционной системе Windows 11
 ### (хранение, извлечение и восстановление учётных данных)
@@ -165,4 +164,3 @@
 [5] What are strong password best practices in 2026? https://safeguard.sh
 
 [6] NIST password guidelines. Optro, 2026. https://optro.ai
-```
